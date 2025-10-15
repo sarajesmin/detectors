@@ -7,10 +7,11 @@ sub define_hit
 {
 	# uploading the hit definition
 	my %hit = init_hit();
-	$hit{"name"}            = "lmu";
-	$hit{"description"}     = "lmu hit definitions ";
-	$hit{"identifiers"}     = "sector chamber layer component";
-	$hit{"signalThreshold"} = "2*KeV";
+	$hit{"name"}            = "urwell";
+	$hit{"description"}     = "urwell hit definitions ";
+	#$hit{"identifiers"}     = "sector chamber layer component";
+	$hit{"identifiers"}	    = "region sector chamber layer component";
+	$hit{"signalThreshold"} = "0.1*KeV";
 	$hit{"timeWindow"}      = "50*ns";
 	$hit{"prodThreshold"}   = "1*mm";
 	$hit{"maxStep"}         = "100*um";

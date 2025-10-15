@@ -16,12 +16,12 @@ our %configuration;
 # i for integers
 # d for doubles
 
-my $bankID   = 2300; # should be changed
-my $bankname = "lmu";
+my $bankID   = 2200; # should be changed
+my $bankname = "urwell";
 
 sub define_bank
 {
-    # uploading the hit definition
+     # uploading the hit definition
     insert_bank_variable(\%configuration, $bankname, "bankid",   $bankID, "Di", "$bankname bank ID");
     insert_bank_variable(\%configuration, $bankname, "sector",       1, "Di", "sector number");
     insert_bank_variable(\%configuration, $bankname, "layer",        2, "Di", "layer number");
@@ -32,5 +32,6 @@ sub define_bank
     insert_bank_variable(\%configuration, $bankname, "ADC_ped" ,     7, "Di", "always 0");
     insert_bank_variable(\%configuration, $bankname, "hitn",        99, "Di", "hit number");
 }
+
 
 
